@@ -1,0 +1,1 @@
+Save your own screenshots here after running and testing the application. Suggested names: 01-home.png, 02-registration-validation.png, 03-login-success.png, 04-unauthenticated-dashboard.png, 05-security-headers.png, 06-logout-test.png. Only include screenshots you actually captured.

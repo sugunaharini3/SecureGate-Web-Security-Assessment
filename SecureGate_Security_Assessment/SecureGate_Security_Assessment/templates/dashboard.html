@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel wide">
+<div class="dash-head"><div><p class="eyebrow">YOUR WORKSPACE</p><h1>Hello, {{ session["username"] }}</h1></div>
+<form method="post" action="{{ url_for('logout') }}"><button class="secondary" type="submit">Sign out</button></form></div>
+<h2>Private notes</h2>
+<form method="post" action="{{ url_for('add_note') }}">
+<label>Add a note<textarea name="content" maxlength="500" required placeholder="Write a short test note..."></textarea></label>
+<button type="submit">Save note</button>
+</form>
+<div class="notes">
+{% for note in notes %}<article>{{ note["content"] }}</article>{% else %}<p class="muted">No notes yet.</p>{% endfor %}
+</div>
+</section>
+{% endblock %}

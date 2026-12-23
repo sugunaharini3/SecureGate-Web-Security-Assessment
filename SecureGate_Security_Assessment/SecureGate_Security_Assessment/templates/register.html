@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel">
+<h1>Create account</h1>
+<form method="post">
+<label>Username<input name="username" minlength="3" maxlength="30" required autocomplete="username"></label>
+<label>Password<input type="password" name="password" minlength="8" required autocomplete="new-password"></label>
+<button type="submit">Register</button>
+</form>
+<p class="muted">Use a made-up test password, not one you use elsewhere.</p>
+</section>
+{% endblock %}

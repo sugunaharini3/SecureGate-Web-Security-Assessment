@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <p class="eyebrow">WEB APPLICATION SECURITY LAB</p>
+  <h1>Build safer.<br><span>Test smarter.</span></h1>
+  <p>SecureGate is a small local application for practicing authentication, input validation, access control, and security-header checks.</p>
+  <div class="actions"><a class="button" href="{{ url_for('register') }}">Create account</a><a class="button secondary" href="{{ url_for('login') }}">Sign in</a></div>
+</section>
+{% endblock %}
